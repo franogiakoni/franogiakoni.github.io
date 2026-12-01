@@ -1,4 +1,4 @@
-/* Fuente: Google Scholar (user=eCAw05QAAAAJ), actualizado 2026-11-16. l = línea: esports | gestion | vr | salud */
+/* Fuente: Google Scholar (user=eCAw05QAAAAJ), actualizado 2026-12-01. l = línea: esports | gestion | vr | salud */
 window.PUBS = [
 {
 "id": "L7CI7m0gUJcC",
@@ -15,7 +15,7 @@ window.PUBS = [
 "t": "The Effect of an Immersive Virtual Reality Physical Activity Intervention on Anthropometric Variables, Physical Fitness, and Blood Pressure in College Students: A Randomized …",
 "a": "A Godoy-Cumillaf, P Fuentes-Merino, J de Souza-Lima, ...",
 "v": "Healthcare 14 (4), 446, 2026",
-"c": 5,
+"c": 7,
 "y": 2026,
 "l": "vr",
 "first": false
@@ -121,10 +121,30 @@ window.PUBS = [
 "first": false
 },
 {
+"id": "tYavs44e6CUC",
+"t": "Sex Differences in Psychological Traits, Training Volume, and Dietary Food-Frequency Patterns in Athletes: Associations with Body Dissatisfaction",
+"a": "MI Ramírez-Goercke, R Yáñez-Sepúlveda, F Giakoni-Ramírez, ...",
+"v": "Sports 14 (11), 530, 2026",
+"c": 0,
+"y": 2026,
+"l": "salud",
+"first": false
+},
+{
 "id": "hMsQuOkrut0C",
 "t": "Infrared thermography of the quadriceps during early passive recovery (0-6 min) after incremental exercise in professional female volleyball athletes",
 "a": "J de Souza-Lima, H Sanhueza-Tapia, C Muñoz-Strale, J Alarcón-Aguilar, ...",
 "v": "Acta Gymnica, 2026",
+"c": 0,
+"y": 2026,
+"l": "salud",
+"first": false
+},
+{
+"id": "TIZ-Mc8IlK0C",
+"t": "Carga hospitalaria, severidad clínica y mortalidad intrahospitalaria en pacientes con cáncer: estudio nacional basado en GRD en Chile",
+"a": "J Souza-Lima, M Parra-Saldias, R Yáñez-Sepúlveda, F Giakoni-Ramírez, ...",
+"v": "Revista médica de Chile 154 (10), 1475-1484, 2026",
 "c": 0,
 "y": 2026,
 "l": "salud",
@@ -355,14 +375,14 @@ window.PUBS = [
 "t": "Supervised machine learning algorithms for the classification of obesity levels using anthropometric indices derived from bioelectrical impedance analysis",
 "a": "R Yáñez-Sepúlveda, A Vásquez-Bonilla, R Olivares, P Olivares, ...",
 "v": "Scientific Reports 15 (1), 30681, 2025",
-"c": 17,
+"c": 20,
 "y": 2025,
 "l": "salud",
 "first": false
 },
 {
 "id": "V3AGJWp-ZtQC",
-"t": "Prediction of children’s subjective well-being from physical activity and sports participation using machine learning techniques: evidence from a multinational study",
+"t": "Prediction of children’s subjective well-being from physical activity and sports participation using machine learning techniques: Evidence from a multinational study",
 "a": "J de Souza-Lima, G Ferrari, R Yáñez-Sepúlveda, F Giakoni-Ramírez, ...",
 "v": "Children 12 (8), 1083, 2025",
 "c": 15,
@@ -374,7 +394,7 @@ window.PUBS = [
 "id": "Tiz5es2fbqcC",
 "t": "Impact on body composition and physical fitness of an exercise program based on immersive virtual reality: A case report",
 "a": "A Godoy-Cumillaf, P Fuentes-Merino, F Giakoni-Ramírez, ...",
-"v": "Journal of Functional Morphology and Kinesiology 10 (1), 56, 2025",
+"v": "Journal of functional morphology and kinesiology 10 (1), 56, 2025",
 "c": 9,
 "y": 2025,
 "l": "vr",
@@ -411,6 +431,16 @@ window.PUBS = [
 "first": false
 },
 {
+"id": "8AbLer7MMksC",
+"t": "Hydration strategies and body composition differences in male and female elite bodybuilders during competition",
+"a": "F Giakoni-Ramírez, C Muñoz-Strale, J de Souza-Lima, L Aránguiz Dote, ...",
+"v": "Nutrients 17 (9), 1554, 2025",
+"c": 5,
+"y": 2025,
+"l": "salud",
+"first": true
+},
+{
 "id": "1qzjygNMrQYC",
 "t": "Association between physical activity, quality of life, barriers to physical activity, and mental health in Chilean adolescents: the MOV-ES study",
 "a": "E Merellano-Navarro, P Pasten-Hernández, J Aristegui-Mondaca, ...",
@@ -429,16 +459,6 @@ window.PUBS = [
 "y": 2025,
 "l": "salud",
 "first": false
-},
-{
-"id": "8AbLer7MMksC",
-"t": "Hydration strategies and body composition differences in male and female elite bodybuilders during competition",
-"a": "F Giakoni-Ramírez, C Muñoz-Strale, J de Souza-Lima, L Aránguiz Dote, ...",
-"v": "Nutrients 17 (9), 1554, 2025",
-"c": 4,
-"y": 2025,
-"l": "salud",
-"first": true
 },
 {
 "id": "t6usbXjVLHcC",
@@ -771,16 +791,6 @@ window.PUBS = [
 "first": false
 },
 {
-"id": "hMod-77fHWUC",
-"t": "Changes in the perceived quality by undergraduate students of a university sports service: A comparison of two measures.",
-"a": "D Duclos-Bastías, PD PONCIANO NÚÑEZ, R Yáñez-Sepúlveda, ...",
-"v": "Journal of Human Sport & Exercise 19 (1), 92, 2024",
-"c": 8,
-"y": 2024,
-"l": "gestion",
-"first": false
-},
-{
 "id": "NhqRSupF_l8C",
 "t": "Impacto de la actividad física en el estrés escolar en niños y adolescentes antes del COVID-19: Una revisión sistemática (Impact of physical activity on school-related stress …",
 "a": "J De Souza-Lima, RAY Sepulveda, G Ferrari, F Giakoni-Ramírez, ...",
@@ -788,6 +798,16 @@ window.PUBS = [
 "c": 7,
 "y": 2024,
 "l": "salud",
+"first": false
+},
+{
+"id": "hMod-77fHWUC",
+"t": "Changes in the perceived quality by undergraduate students of a university sports service: A comparison of two measures.",
+"a": "D Duclos-Bastías, PD PONCIANO NÚÑEZ, R Yáñez-Sepúlveda, ...",
+"v": "Journal of Human Sport & Exercise 19 (1), 92, 2024",
+"c": 7,
+"y": 2024,
+"l": "gestion",
 "first": false
 },
 {
@@ -914,7 +934,7 @@ window.PUBS = [
 "id": "EkHepimYqZsC",
 "t": "Basic psychological needs during the physical education class in Chilean adolescents",
 "a": "R Yáñez-Sepúlveda, N Barra-González, D Mundaca-Díaz, ...",
-"v": "Retos 58, 783-789, 2024",
+"v": "Federacion Espanola de Docentes de Educacion Fisica, 2024",
 "c": 1,
 "y": 2024,
 "l": "salud",
@@ -931,6 +951,16 @@ window.PUBS = [
 "first": false
 },
 {
+"id": "g3aElNc5_aQC",
+"t": "Effects on vertical jump performance of university students using virtual reality on the ICAROS® unstable platform",
+"a": "F Giakoni-Ramírez, R Yañez-Sepúlveda, C Muñoz-Strale, ...",
+"v": "Federacion Espanola de Docentes de Educacion Fisica, 2024",
+"c": 0,
+"y": 2024,
+"l": "vr",
+"first": true
+},
+{
 "id": "EUQCXRtRnyEC",
 "t": "Efectos del uso de la realidad virtual sobre la plataforma inestable ICAROS® en la capacidad de salto ver-tical de estudiantes universitarios (Effects on vertical jump …",
 "a": "F Giakoni-Ramírez, R Yañez-Sepúlveda, C Muñoz-Strale, ...",
@@ -939,6 +969,16 @@ window.PUBS = [
 "y": 2024,
 "l": "vr",
 "first": true
+},
+{
+"id": "KUbvn5osdkgC",
+"t": "Perception of the resident population on corporate social responsibility and its link to the development of the SDGs of the Pan American and Parapan American Games Santiago 2023",
+"a": "M Ulloa-Hernández, C Muñoz-Strale, EI Farías-Torbidoni, ...",
+"v": "Federacion Espanola de Docentes de Educacion Fisica, 2024",
+"c": 0,
+"y": 2024,
+"l": "gestion",
+"first": false
 },
 {
 "id": "_xSYboBqXhAC",
@@ -1055,7 +1095,7 @@ window.PUBS = [
 "t": "The association between sedentary behavior, physical activity, and physical fitness with body mass index and sleep time in Chilean girls and boys: a cross-sectional study",
 "a": "A Godoy-Cumillaf, P Fuentes-Merino, C Farías-Valenzuela, ...",
 "v": "Children 10 (6), 981, 2023",
-"c": 32,
+"c": 33,
 "y": 2023,
 "l": "salud",
 "first": false
@@ -1093,8 +1133,8 @@ window.PUBS = [
 {
 "id": "isC4tDSrTZIC",
 "t": "Aproximación a la calidad percibida de un servicio deportivo universitario. Un estudio de caso",
-"a": "C Matus-Castillo, MS Sáez, DO González, D Duclos-Bastías, FG Ramírez, ...",
-"v": "PODIUM-Revista de Ciencia y Tecnologia en la Cultura Física 18 (2), e1376-e1376, 2023",
+"a": "C Matus-Castillo, M Sanhueza Sáez, D Oliva González, D Duclos-Bastías, ...",
+"v": "Podium. Revista de Ciencia y Tecnología en la Cultura Física 18 (2), 2023",
 "c": 12,
 "y": 2023,
 "l": "gestion",
@@ -1115,7 +1155,7 @@ window.PUBS = [
 "t": "Valoración de las competencias profesionales en gestores deportivos municipales de Chile (Valuations of professional competencies in municipal sports managers in Chile)",
 "a": "D Duclos-Bastías, C Matus-Castillo, J Flández-Valderrama, ...",
 "v": "Retos 50 (98), 831-837, 2023",
-"c": 7,
+"c": 8,
 "y": 2023,
 "l": "gestion",
 "first": false
@@ -1131,6 +1171,16 @@ window.PUBS = [
 "first": false
 },
 {
+"id": "-f6ydRqryjwC",
+"t": "Intenciones futuras de los residentes sobre la celebración la Fórmula E en Santiago de Chile",
+"a": "D Duclos-Bastías, D Parra-Camacho, F Giakoni-Ramírez, ...",
+"v": "Universidad de Murcia, 2023",
+"c": 6,
+"y": 2023,
+"l": "gestion",
+"first": false
+},
+{
 "id": "HDshCWvjkbEC",
 "t": "Effects of physical activity interventions on anthropometric indicators and health indices in Chilean children and adolescents: A protocol for systematic review and/or meta …",
 "a": "A Godoy-Cumillaf, C Farias-Valenzuela, D Duclos-Bastias, ...",
@@ -1141,11 +1191,11 @@ window.PUBS = [
 "first": false
 },
 {
-"id": "-f6ydRqryjwC",
-"t": "Intenciones futuras de los residentes sobre la celebración la Fórmula E en Santiago de Chile",
-"a": "D Duclos-Bastías, D Parra-Camacho, F Giakoni-Ramírez, ...",
-"v": "Universidad de Murcia, 2023",
-"c": 5,
+"id": "NMxIlDl6LWMC",
+"t": "Rendimiento en los Juegos Panamericanos de Santiago 2023: Predicción mediante método de suavización exponencial simple",
+"a": "J Flández, R Vargas, V Jacques, M Cornejo, R Gajardo-Burgos, ...",
+"v": "Ciencias de la actividad física (Talca) 24 (2), 0-0, 2023",
+"c": 4,
 "y": 2023,
 "l": "gestion",
 "first": false
@@ -1156,16 +1206,6 @@ window.PUBS = [
 "a": "D Duclos-Bastías, K Hepp, DÁ Arias, F Giakoni-Ramírez, PL Calderon",
 "v": "Sport Management in the Ibero-American World: Product and Service Innovations, 2, 2023",
 "c": 4,
-"y": 2023,
-"l": "gestion",
-"first": false
-},
-{
-"id": "NMxIlDl6LWMC",
-"t": "Rendimiento en los Juegos Panamericanos de Santiago 2023: Predicción mediante método de suavización exponencial simple",
-"a": "J Flández, R Vargas, V Jacques, M Cornejo, R Gajardo-Burgos, ...",
-"v": "Ciencias de la actividad física (Talca) 24 (2), 0-0, 2023",
-"c": 3,
 "y": 2023,
 "l": "gestion",
 "first": false
@@ -1285,7 +1325,7 @@ window.PUBS = [
 "t": "Professional esports players: motivation and physical activity levels",
 "a": "F Giakoni-Ramírez, E Merellano-Navarro, D Duclos-Bastías",
 "v": "International journal of environmental research and public health 19 (4), 2256, 2022",
-"c": 166,
+"c": 167,
 "y": 2022,
 "l": "gestion",
 "first": true
@@ -1465,7 +1505,7 @@ window.PUBS = [
 "t": "Educación Física en Chile: tiempo de dedicación y su influencia en la condición física, composición corporal y nivel de actividad física en escolares (Physical Education in …",
 "a": "F Giakoni, PP Bettancourt, D Duclos-Bastías",
 "v": "Retos 39, 24-29, 2021",
-"c": 76,
+"c": 77,
 "y": 2021,
 "l": "salud",
 "first": true
@@ -1475,7 +1515,7 @@ window.PUBS = [
 "t": "Better managers for more sustainability sports organizations: Validation of sports managers competency scale (COSM) in Chile",
 "a": "D Duclos-Bastías, F Giakoni-Ramírez, D Parra-Camacho, W Rendic-Vera, ...",
 "v": "Sustainability 13 (2), 724, 2021",
-"c": 43,
+"c": 44,
 "y": 2021,
 "l": "gestion",
 "first": false

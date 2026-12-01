@@ -1,4 +1,4 @@
-/* Apariciones en prensa. Fuente: Google Noticias + entradas manuales ("manual": true). Actualizado 2026-11-23.
+/* Apariciones en prensa. Fuente: Google Noticias + entradas manuales ("manual": true). Actualizado 2026-12-01.
    k = columna | prensa | unab | tv | radio | podcast */
 window.PRESS = [
 {
@@ -189,6 +189,13 @@ window.PRESS = [
 "s": "Vilas Radio",
 "k": "columna",
 "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNajV6MjR4X09xczZzek1WM29wd3pWdkVDYjIyTGtseUowM3NVelluY2VRaHZwUGtCVUcyci1sRHFFcUd4T1pSb21pOEpfTElyZm9OTlJYVC1feUR6ak9tTHFWTjh2M3RlUE9hclhUUVg3WGpMdV9YWFdSU090Z1BsUElDY2xPdGRxZUFvYm1pRmswdnppQzhmcExTTEptX290bEdsQ3daWFdZZw?oc=5"
+},
+{
+"d": "2026-03-04",
+"t": "“Si no apuesto, me aburro”: la nueva forma en que los chilenos viven el deporte",
+"s": "G5noticias",
+"k": "columna",
+"u": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQQUttbC1OR3JaaUpzbEJaNmJEUzlEc2owR3dYT1dBYlRmUDhTNUhnOWJSakRPNTZfa2JNelJScW04Vmo0Tk82TkNOSkdMRXhueC1tZWZsWmVpRGNSNm9zeXRzVG1xUFRfcVl6VVI1Z0VkU19qaUtJdGlVRWlLYlhxZzh3a1hlRnppdHBFS2owLVVFbS1PN3l0ajVwQVJVbHhUSDl0eU9DZDkzY0lsLW16X1U3NjRjQ1JVWGxqZEVNME1ubUZTUHg1M2c3Z0RjUTk3eDZ4RkpJaDVxRjNVdGsxTU9wa2NhQnpUaVgxbjRmMnpicEJGcGJEM1pHUC1TMHdwNnRqMTlmWmttV3VXbFNsUFZWamRoQQ?oc=5"
 },
 {
 "d": "2026-02-19",
