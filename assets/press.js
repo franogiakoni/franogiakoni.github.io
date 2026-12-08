@@ -1,6 +1,13 @@
-/* Apariciones en prensa. Fuente: Google Noticias + entradas manuales ("manual": true). Actualizado 2026-12-01.
+/* Apariciones en prensa. Fuente: Google Noticias + entradas manuales ("manual": true). Actualizado 2026-12-08.
    k = columna | prensa | unab | tv | radio | podcast */
 window.PRESS = [
+{
+"d": "2026-12-05",
+"t": "Si mañana se prohíben las apuestas deportivas ¿Quién paga la camiseta?",
+"s": "G5noticias",
+"k": "columna",
+"u": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQc25xbXh1aU9wcFZCN0MzczIxYTg3Mms3Mkg3MEdyV3Y5VlNxaU0zQnp1N2hCcmpjN3BJWHJwejRpQjZPVnB2bTdvenpQQkpRVnBiMnV4RUt4bHZQcG5WUjhqVUN1czI4aldTRUhRZUdLWkR6UUhxa0czMERoRlRGUjMtU0VfZDFhRzVGeFB1ek1xbGVtR3E0MGFlME5tU0R6aTBjandOS0ZFM3RGb0ZsMjNCWXMtVks4aUNCZWFnUzNJZmNTSGN2MEJyRmpXVFNYUklBZ1EwSDBuS1R1ZGo0am44VGtBUXBDSExNbVMzZmY3bU5QOUYyQndsNnAxSkptNTh0NTNkaw?oc=5"
+},
 {
 "d": "2026-11-10",
 "t": "Chile hará mundial de la inclusión, pero 8 de cada 10 personas con discapacidad no hacen deporte",
