@@ -1,4 +1,4 @@
-/* Fuente: Google Scholar (user=eCAw05QAAAAJ), actualizado 2026-12-01. l = línea: esports | gestion | vr | salud */
+/* Fuente: Google Scholar (user=eCAw05QAAAAJ), actualizado 2026-12-15. l = línea: esports | gestion | vr | salud */
 window.PUBS = [
 {
 "id": "L7CI7m0gUJcC",
@@ -18,6 +18,16 @@ window.PUBS = [
 "c": 7,
 "y": 2026,
 "l": "vr",
+"first": false
+},
+{
+"id": "NJ774b8OgUMC",
+"t": "Predicting Physical Inactivity in Chilean Adults: A Comparison of Survey-Weighted Logistic Regression and Explainable Machine Learning Models",
+"a": "J de Souza-Lima, R Yáñez-Sepúlveda, F Giakoni-Ramírez, ...",
+"v": "Data 11 (4), 73, 2026",
+"c": 4,
+"y": 2026,
+"l": "salud",
 "first": false
 },
 {
@@ -51,10 +61,10 @@ window.PUBS = [
 "first": false
 },
 {
-"id": "NJ774b8OgUMC",
-"t": "Predicting Physical Inactivity in Chilean Adults: A Comparison of Survey-Weighted Logistic Regression and Explainable Machine Learning Models",
-"a": "J de Souza-Lima, R Yáñez-Sepúlveda, F Giakoni-Ramírez, ...",
-"v": "Data 11 (4), 73, 2026",
+"id": "tOudhMTPpwUC",
+"t": "Trends and determinants of hospitalizations among diabetic patients in Chile: A 4-year analysis (2019–2022)",
+"a": "J de Souza-Lima, F Giakoni-Ramírez, M Parra-Saldías, M dos Santos, ...",
+"v": "International Journal of Diabetes in Developing Countries 46 (1), 134-142, 2026",
 "c": 2,
 "y": 2026,
 "l": "salud",
@@ -101,21 +111,21 @@ window.PUBS = [
 "first": false
 },
 {
-"id": "tOudhMTPpwUC",
-"t": "Trends and determinants of hospitalizations among diabetic patients in Chile: A 4-year analysis (2019–2022)",
-"a": "J de Souza-Lima, F Giakoni-Ramírez, M Parra-Saldías, M dos Santos, ...",
-"v": "International Journal of Diabetes in Developing Countries 46 (1), 134-142, 2026",
+"id": "WqliGbK-hY8C",
+"t": "Análisis del Conocimiento Didáctico del Contenido (CDC) en profesores de pedagogía en Educación Física en Chile",
+"a": "CM Strale, S Urra-Águila, P Kahn, J Alarcón-Aguilar, J De Souza-Lima, ...",
+"v": "Retos 75, 572-582, 2026",
 "c": 1,
 "y": 2026,
 "l": "salud",
 "first": false
 },
 {
-"id": "WqliGbK-hY8C",
-"t": "Análisis del Conocimiento Didáctico del Contenido (CDC) en profesores de pedagogía en Educación Física en Chile",
-"a": "CM Strale, S Urra-Águila, P Kahn, J Alarcón-Aguilar, J De Souza-Lima, ...",
-"v": "Retos 75, 572-582, 2026",
-"c": 1,
+"id": "gsN89kCJA0AC",
+"t": "Day-to-Day Step Count Variability and Symptoms of Anxiety and Stress in University Students: A Secondary Analysis of Objective Seven-Day Monitoring Data",
+"a": "A Godoy-Cumillaf, J de Souza-Lima, F Giakoni-Ramírez, C Muñoz-Strale, ...",
+"v": "Healthcare, 2026",
+"c": 0,
 "y": 2026,
 "l": "salud",
 "first": false
@@ -132,8 +142,8 @@ window.PUBS = [
 },
 {
 "id": "hMsQuOkrut0C",
-"t": "Infrared thermography of the quadriceps during early passive recovery (0-6 min) after incremental exercise in professional female volleyball athletes",
-"a": "J de Souza-Lima, H Sanhueza-Tapia, C Muñoz-Strale, J Alarcón-Aguilar, ...",
+"t": "Infrared thermography of the quadriceps during early passive recovery (0–6 min) after incremental exercise in professional female volleyball athletes",
+"a": "J de Souza-Lima¹, H Sanhueza-Tapia¹, C Muñoz-Strale¹, ...",
 "v": "Acta Gymnica, 2026",
 "c": 0,
 "y": 2026,
@@ -152,9 +162,9 @@ window.PUBS = [
 },
 {
 "id": "4MWp96NkSFoC",
-"t": "Hospital Burden, Clinical Severity, and In-Hospital Mortality Among Patients with Cancer: A Nationwide DRG-Based Study from Chile",
-"a": "J De Souza-Lima, M Parra-Saldias, R Yáñez-Sepúlveda, ...",
-"v": "Revista Médica de Chile 154 (10), 2026",
+"t": "Hospital Burden, Clinical Severity, and InHospital Mortality Among Patients with Cancer: A Nationwide DRG-Based Study from Chile",
+"a": "J de Souza-Lima, M Parra-Saldias, R Yáñez-Sepúlveda, ...",
+"v": "Revista medica de Chile 154 (10), 1475-1484, 2026",
 "c": 0,
 "y": 2026,
 "l": "salud",
@@ -164,7 +174,7 @@ window.PUBS = [
 "id": "ML0RJ9NH7IQC",
 "t": "Offensive and Defensive Performance Profiles Associated with Group-Stage Advancement in Elite International Football: An Exploratory Analysis of the 2024 Copa América",
 "a": "F Giakoni-Ramírez, J de Souza-Lima, R Yáñez-Sepúlveda, ...",
-"v": "Applied Sciences 16 (20), 10074, 2026",
+"v": "MDPI, 2026",
 "c": 0,
 "y": 2026,
 "l": "salud",
@@ -375,14 +385,14 @@ window.PUBS = [
 "t": "Supervised machine learning algorithms for the classification of obesity levels using anthropometric indices derived from bioelectrical impedance analysis",
 "a": "R Yáñez-Sepúlveda, A Vásquez-Bonilla, R Olivares, P Olivares, ...",
 "v": "Scientific Reports 15 (1), 30681, 2025",
-"c": 20,
+"c": 21,
 "y": 2025,
 "l": "salud",
 "first": false
 },
 {
 "id": "V3AGJWp-ZtQC",
-"t": "Prediction of children’s subjective well-being from physical activity and sports participation using machine learning techniques: Evidence from a multinational study",
+"t": "Prediction of children’s subjective well-being from physical activity and sports participation using machine learning techniques: evidence from a multinational study",
 "a": "J de Souza-Lima, G Ferrari, R Yáñez-Sepúlveda, F Giakoni-Ramírez, ...",
 "v": "Children 12 (8), 1083, 2025",
 "c": 15,
@@ -431,6 +441,16 @@ window.PUBS = [
 "first": false
 },
 {
+"id": "LPZeul_q3PIC",
+"t": "Factores psicológicos en jugadores de pádel: una revisión sistemática",
+"a": "R Yáñez-Sepúlveda, J Olivares-Arancibia, A Vásquez-Bonilla, ...",
+"v": "Retos 68, 466-484, 2025",
+"c": 5,
+"y": 2025,
+"l": "salud",
+"first": false
+},
+{
 "id": "8AbLer7MMksC",
 "t": "Hydration strategies and body composition differences in male and female elite bodybuilders during competition",
 "a": "F Giakoni-Ramírez, C Muñoz-Strale, J de Souza-Lima, L Aránguiz Dote, ...",
@@ -445,16 +465,6 @@ window.PUBS = [
 "t": "Association between physical activity, quality of life, barriers to physical activity, and mental health in Chilean adolescents: the MOV-ES study",
 "a": "E Merellano-Navarro, P Pasten-Hernández, J Aristegui-Mondaca, ...",
 "v": "Healthcare 13 (16), 2028, 2025",
-"c": 4,
-"y": 2025,
-"l": "salud",
-"first": false
-},
-{
-"id": "LPZeul_q3PIC",
-"t": "Factores psicológicos en jugadores de pádel: una revisión sistemática",
-"a": "R Yáñez-Sepúlveda, J Olivares-Arancibia, A Vásquez-Bonilla, ...",
-"v": "Retos 68, 466-484, 2025",
 "c": 4,
 "y": 2025,
 "l": "salud",
@@ -735,7 +745,7 @@ window.PUBS = [
 "t": "Condición Física, Actividad Física y Calidad de Vida en Estudiantes Universitarios Chilenos (Physical Fitness, Physical Activity and Quality of Life in Chilean College Students)",
 "a": "CM Strale, F Giakoni-Ramírez, F Pinochet, A Godoy-Cumillaf, ...",
 "v": "Retos 56, 521-530, 2024",
-"c": 34,
+"c": 35,
 "y": 2024,
 "l": "salud",
 "first": false
@@ -745,7 +755,7 @@ window.PUBS = [
 "t": "Ripples of change: transforming lives and communities through sport in Colombia",
 "a": "PD Ponciano Núñez, A Lyras, C Matus-Castillo, F Giakoni-Ramírez, ...",
 "v": "Frontiers in Sports and Active Living 6, 1536433, 2024",
-"c": 13,
+"c": 14,
 "y": 2024,
 "l": "gestion",
 "first": false
@@ -775,7 +785,7 @@ window.PUBS = [
 "t": "Association between gross motor competence and physical fitness in Chilean children aged 4 to 6 years",
 "a": "A Godoy-Cumillaf, P Fuentes-Merino, F Giakoni-Ramírez, ...",
 "v": "Children 11 (5), 561, 2024",
-"c": 9,
+"c": 10,
 "y": 2024,
 "l": "gestion",
 "first": false
@@ -871,6 +881,16 @@ window.PUBS = [
 "first": true
 },
 {
+"id": "W5xh706n7nkC",
+"t": "ANALYSIS OF VISUAL STRATEGY AND ADVERTISING EFFECTIVENESS ON STREAMING ESPORTS VIEWERS.",
+"a": "F Giakoni, A Manzanares, F Segado",
+"v": "Cultura, Ciencia y Deporte 19 (60), 225, 2024",
+"c": 3,
+"y": 2024,
+"l": "gestion",
+"first": true
+},
+{
 "id": "HoB7MX3m0LUC",
 "t": "Physical fitness, physical activity and quality of life in Chilean college students.",
 "a": "CM Strale, F Giakoni-Ramírez, F Pinochet, A Godoy-Cumillaf, ...",
@@ -901,16 +921,6 @@ window.PUBS = [
 "first": false
 },
 {
-"id": "W5xh706n7nkC",
-"t": "ANALYSIS OF VISUAL STRATEGY AND ADVERTISING EFFECTIVENESS ON STREAMING ESPORTS VIEWERS.",
-"a": "F Giakoni, A Manzanares, F Segado",
-"v": "Cultura, Ciencia y Deporte 19 (60), 225, 2024",
-"c": 2,
-"y": 2024,
-"l": "gestion",
-"first": true
-},
-{
 "id": "OU6Ihb5iCvQC",
 "t": "Análisis de los eventos deportivos realizados en entornos naturales: el caso de los parques y reservas nacionales de Chile",
 "a": "M Ulloa-Hernández, F Giakoni-Ramírez, JA Sánchez-Sáez, ...",
@@ -928,16 +938,6 @@ window.PUBS = [
 "c": 1,
 "y": 2024,
 "l": "gestion",
-"first": false
-},
-{
-"id": "EkHepimYqZsC",
-"t": "Basic psychological needs during the physical education class in Chilean adolescents",
-"a": "R Yáñez-Sepúlveda, N Barra-González, D Mundaca-Díaz, ...",
-"v": "Federacion Espanola de Docentes de Educacion Fisica, 2024",
-"c": 1,
-"y": 2024,
-"l": "salud",
 "first": false
 },
 {
@@ -985,6 +985,16 @@ window.PUBS = [
 "t": "A comprehensive analysis of a patient with anterior interosseous nerve neuropathy",
 "a": "JDS Lima, P Valdivia-Moral, S Mahecha-Matsudo, VKR Matsudo, ...",
 "v": "Revista Cubana de Medicina Militar 53 (4), e024066721-e024066721, 2024",
+"c": 0,
+"y": 2024,
+"l": "salud",
+"first": false
+},
+{
+"id": "EkHepimYqZsC",
+"t": "Basic psychological needs during the physical education class in Chilean adolescents",
+"a": "R Yáñez-Sepúlveda, N Barra-González, D Mundaca-Díaz, ...",
+"v": "Federacion Espanola de Docentes de Educacion Fisica, 2024",
 "c": 0,
 "y": 2024,
 "l": "salud",
@@ -1061,16 +1071,6 @@ window.PUBS = [
 "first": true
 },
 {
-"id": "rO6llkc54NcC",
-"t": "Analysis of visual strategy and advertising effectiveness on streaming esports viewers",
-"a": "FG Ramírez, AM Serrano, FS Segado",
-"v": "Cultura, ciencia y deporte 19 (60), 9, 2024",
-"c": 0,
-"y": 2024,
-"l": "gestion",
-"first": true
-},
-{
 "id": "RGFaLdJalmkC",
 "t": "Changes in the perceived quality by undergraduate students of a university sports service",
 "a": "DD Bastías, PDP Nuñez, RY Sepúlveda, FG Ramírez",
@@ -1085,7 +1085,7 @@ window.PUBS = [
 "t": "Physical activity in immersive virtual reality: a scoping review",
 "a": "F Giakoni-Ramírez, A Godoy-Cumillaf, S Espoz-Lazo, D Duclos-Bastias, ...",
 "v": "Healthcare 11 (11), 1553, 2023",
-"c": 49,
+"c": 50,
 "y": 2023,
 "l": "vr",
 "first": true
@@ -1115,7 +1115,7 @@ window.PUBS = [
 "t": "Activating specific handball’s defensive motor behaviors in young female players: A non-linear approach",
 "a": "S Espoz-Lazo, C Farías-Valenzuela, C Hinojosa-Torres, ...",
 "v": "Children 10 (3), 469, 2023",
-"c": 20,
+"c": 21,
 "y": 2023,
 "l": "salud",
 "first": false
@@ -1325,7 +1325,7 @@ window.PUBS = [
 "t": "Professional esports players: motivation and physical activity levels",
 "a": "F Giakoni-Ramírez, E Merellano-Navarro, D Duclos-Bastías",
 "v": "International journal of environmental research and public health 19 (4), 2256, 2022",
-"c": 167,
+"c": 168,
 "y": 2022,
 "l": "gestion",
 "first": true
@@ -1335,7 +1335,7 @@ window.PUBS = [
 "t": "A cross-sectional study on self-perceived health and physical activity level in the Spanish population",
 "a": "Á Denche-Zamorano, M Mendoza-Muñoz, J Carlos-Vivas, ...",
 "v": "International journal of environmental research and public health 19 (9), 5656, 2022",
-"c": 29,
+"c": 30,
 "y": 2022,
 "l": "salud",
 "first": false
@@ -1415,7 +1415,7 @@ window.PUBS = [
 "t": "AUTOCONCEPTO Y BULLYING EN LA EDUCACIÓN FÍSICA DE LA EDUCACIÓN SECUNDARIA OBLIGATORIA: UNA REVISIÓN SISTEMÁTICA.",
 "a": "J Arcila-Arango, E Correderas-Campuzano, C Farías-Valenzuela, ...",
 "v": "Journal of Sport & Health Research 14, 1, 2022",
-"c": 6,
+"c": 7,
 "y": 2022,
 "l": "salud",
 "first": false
@@ -1505,7 +1505,7 @@ window.PUBS = [
 "t": "Educación Física en Chile: tiempo de dedicación y su influencia en la condición física, composición corporal y nivel de actividad física en escolares (Physical Education in …",
 "a": "F Giakoni, PP Bettancourt, D Duclos-Bastías",
 "v": "Retos 39, 24-29, 2021",
-"c": 77,
+"c": 79,
 "y": 2021,
 "l": "salud",
 "first": true
@@ -1535,7 +1535,7 @@ window.PUBS = [
 "t": "Impact of COVID-19 on sustainable university sports: analysis of physical activity and positive and negative affects in athletes",
 "a": "D Duclos-Bastías, F Vallejo-Reyes, F Giakoni-Ramírez, D Parra-Camacho",
 "v": "Sustainability 13 (11), 6095, 2021",
-"c": 18,
+"c": 19,
 "y": 2021,
 "l": "gestion",
 "first": false

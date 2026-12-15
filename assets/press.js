@@ -1,6 +1,13 @@
-/* Apariciones en prensa. Fuente: Google Noticias + entradas manuales ("manual": true). Actualizado 2026-12-08.
+/* Apariciones en prensa. Fuente: Google Noticias + entradas manuales ("manual": true). Actualizado 2026-12-15.
    k = columna | prensa | unab | tv | radio | podcast */
 window.PRESS = [
+{
+"d": "2026-12-09",
+"t": "Adolescentes sedentarios: quince años de campañas que no lograron moverlos",
+"s": "Diario El Heraldo",
+"k": "prensa",
+"u": "https://www.diarioelheraldo.cl/noticia/adolescentes-sedentarios-quince-anos-de-campanas-que-no-lograron-moverlos"
+},
 {
 "d": "2026-12-05",
 "t": "Si mañana se prohíben las apuestas deportivas ¿Quién paga la camiseta?",
