@@ -1,6 +1,13 @@
-/* Apariciones en prensa. Fuente: Google Noticias + entradas manuales ("manual": true). Actualizado 2026-12-15.
+/* Apariciones en prensa. Fuente: Google Noticias + entradas manuales ("manual": true). Actualizado 2026-12-21.
    k = columna | prensa | unab | tv | radio | podcast */
 window.PRESS = [
+{
+"d": "2026-12-20",
+"t": "Niñas y movimiento: la prueba pendiente de la ley de 60 minutos",
+"s": "G5noticias",
+"k": "columna",
+"u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPRExSdldMTkt5dVN6alVNOUgweFhWT0FjZ25hcFhmOWlrOW1mMXJWRkxhMmg2am4wRmdPblZsd2NRcTJURnVJbUJmdkloTzhXRXVCZXpmeU1hLWdZMkltOWNjd3dYbGtXU2FlcXhlc09nRXVRakdPX0ljUUdVd0JXM3pWYlR3dWhjLURDdHVEREgzcl9fa3pQTTFVSTRWTzBrT3JSS1dhSS15NFAyWksyZ0ZXY1FUSXFNanJfYmtCckMzeTVXWHBadUtmVk95elZ1c2dsNFdIU1BabnZKOGRTWEN0VGpFcFRaMURCU2lQVFZYcFNOb3A0SVZEZ1hwLXc?oc=5"
+},
 {
 "d": "2026-12-09",
 "t": "Adolescentes sedentarios: quince años de campañas que no lograron moverlos",

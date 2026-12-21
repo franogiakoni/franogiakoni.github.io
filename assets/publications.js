@@ -1,4 +1,4 @@
-/* Fuente: Google Scholar (user=eCAw05QAAAAJ), actualizado 2026-12-15. l = línea: esports | gestion | vr | salud */
+/* Fuente: Google Scholar (user=eCAw05QAAAAJ), actualizado 2026-12-21. l = línea: esports | gestion | vr | salud */
 window.PUBS = [
 {
 "id": "L7CI7m0gUJcC",
@@ -15,7 +15,7 @@ window.PUBS = [
 "t": "The Effect of an Immersive Virtual Reality Physical Activity Intervention on Anthropometric Variables, Physical Fitness, and Blood Pressure in College Students: A Randomized …",
 "a": "A Godoy-Cumillaf, P Fuentes-Merino, J de Souza-Lima, ...",
 "v": "Healthcare 14 (4), 446, 2026",
-"c": 7,
+"c": 8,
 "y": 2026,
 "l": "vr",
 "first": false
@@ -52,9 +52,9 @@ window.PUBS = [
 },
 {
 "id": "1yQoGdGgb4wC",
-"t": "Machine Learning And Non-Invasive Monitoring Technologies For Training Load Management In Women’s Volleyball: A Scoping Review. Sports, 14 (2)",
-"a": "HG Sanhueza Tapia, F Giakoni-Ramírez, J De Souza-Lima, ...",
-"v": "",
+"t": "Machine Learning and Non-Invasive Monitoring Technologies for Training Load Management in Women’s Volleyball: A Scoping Review",
+"a": "HG Sanhueza Tapia, F Giakoni-Ramírez, J de Souza-Lima, ...",
+"v": "Sports 14 (2), 74, 2026",
 "c": 3,
 "y": 2026,
 "l": "gestion",
@@ -124,7 +124,7 @@ window.PUBS = [
 "id": "gsN89kCJA0AC",
 "t": "Day-to-Day Step Count Variability and Symptoms of Anxiety and Stress in University Students: A Secondary Analysis of Objective Seven-Day Monitoring Data",
 "a": "A Godoy-Cumillaf, J de Souza-Lima, F Giakoni-Ramírez, C Muñoz-Strale, ...",
-"v": "Healthcare, 2026",
+"v": "Healthcare 14 (23), 4146, 2026",
 "c": 0,
 "y": 2026,
 "l": "salud",
@@ -174,7 +174,7 @@ window.PUBS = [
 "id": "ML0RJ9NH7IQC",
 "t": "Offensive and Defensive Performance Profiles Associated with Group-Stage Advancement in Elite International Football: An Exploratory Analysis of the 2024 Copa América",
 "a": "F Giakoni-Ramírez, J de Souza-Lima, R Yáñez-Sepúlveda, ...",
-"v": "MDPI, 2026",
+"v": "Applied Sciences 16 (20), 10074, 2026",
 "c": 0,
 "y": 2026,
 "l": "salud",
@@ -431,6 +431,16 @@ window.PUBS = [
 "first": false
 },
 {
+"id": "LPZeul_q3PIC",
+"t": "Factores psicológicos en jugadores de pádel: una revisión sistemática",
+"a": "R Yáñez-Sepúlveda, J Olivares-Arancibia, A Vásquez-Bonilla, ...",
+"v": "Retos 68, 466-484, 2025",
+"c": 6,
+"y": 2025,
+"l": "salud",
+"first": false
+},
+{
 "id": "08ZZubdj9fEC",
 "t": "Effects of a physical exercise program executed through immersive virtual reality on physical fitness and body composition in college adults: protocol for a randomized …",
 "a": "AG Cumillaf, P Fuentes-Merino, F Giakoni-Ramírez, D Duclos-Bastías, ...",
@@ -441,10 +451,10 @@ window.PUBS = [
 "first": false
 },
 {
-"id": "LPZeul_q3PIC",
-"t": "Factores psicológicos en jugadores de pádel: una revisión sistemática",
-"a": "R Yáñez-Sepúlveda, J Olivares-Arancibia, A Vásquez-Bonilla, ...",
-"v": "Retos 68, 466-484, 2025",
+"id": "1qzjygNMrQYC",
+"t": "Association between physical activity, quality of life, barriers to physical activity, and mental health in Chilean adolescents: the MOV-ES study",
+"a": "E Merellano-Navarro, P Pasten-Hernández, J Aristegui-Mondaca, ...",
+"v": "Healthcare 13 (16), 2028, 2025",
 "c": 5,
 "y": 2025,
 "l": "salud",
@@ -461,21 +471,11 @@ window.PUBS = [
 "first": true
 },
 {
-"id": "1qzjygNMrQYC",
-"t": "Association between physical activity, quality of life, barriers to physical activity, and mental health in Chilean adolescents: the MOV-ES study",
-"a": "E Merellano-Navarro, P Pasten-Hernández, J Aristegui-Mondaca, ...",
-"v": "Healthcare 13 (16), 2028, 2025",
-"c": 4,
-"y": 2025,
-"l": "salud",
-"first": false
-},
-{
 "id": "t6usbXjVLHcC",
 "t": "Gender Differences in School Stress and Academic Satisfaction in Pre-Adolescents: The Role of Physical Activity",
 "a": "J Souza-Lima, G Ferrari, R Yáñez-Sepúlveda, F Giakoni-Ramírez, ...",
 "v": "Children 12 (10), 1282, 2025",
-"c": 3,
+"c": 4,
 "y": 2025,
 "l": "salud",
 "first": false
@@ -791,21 +791,21 @@ window.PUBS = [
 "first": false
 },
 {
-"id": "ldfaerwXgEUC",
-"t": "Test-retest reliability of Latin American Group for Maturity (GDLAM) protocol in older women",
-"a": "Á Huerta Ojeda, E Jofré-Saldía, J Arriagada Molina, P Rojas Quinchavil, ...",
-"v": "Plos one 19 (4), e0302134, 2024",
+"id": "NhqRSupF_l8C",
+"t": "Impacto de la actividad física en el estrés escolar en niños y adolescentes antes del COVID-19: Una revisión sistemática (Impact of physical activity on school-related stress …",
+"a": "J De Souza-Lima, RAY Sepulveda, G Ferrari, F Giakoni-Ramírez, ...",
+"v": "Retos 61, 748-757, 2024",
 "c": 8,
 "y": 2024,
 "l": "salud",
 "first": false
 },
 {
-"id": "NhqRSupF_l8C",
-"t": "Impacto de la actividad física en el estrés escolar en niños y adolescentes antes del COVID-19: Una revisión sistemática (Impact of physical activity on school-related stress …",
-"a": "J De Souza-Lima, RAY Sepulveda, G Ferrari, F Giakoni-Ramírez, ...",
-"v": "Retos 61, 748-757, 2024",
-"c": 7,
+"id": "ldfaerwXgEUC",
+"t": "Test-retest reliability of Latin American Group for Maturity (GDLAM) protocol in older women",
+"a": "Á Huerta Ojeda, E Jofré-Saldía, J Arriagada Molina, P Rojas Quinchavil, ...",
+"v": "Plos one 19 (4), e0302134, 2024",
+"c": 8,
 "y": 2024,
 "l": "salud",
 "first": false
@@ -925,7 +925,7 @@ window.PUBS = [
 "t": "Análisis de los eventos deportivos realizados en entornos naturales: el caso de los parques y reservas nacionales de Chile",
 "a": "M Ulloa-Hernández, F Giakoni-Ramírez, JA Sánchez-Sáez, ...",
 "v": "Pirineos 179, e087-e087, 2024",
-"c": 1,
+"c": 2,
 "y": 2024,
 "l": "gestion",
 "first": false
@@ -1115,7 +1115,7 @@ window.PUBS = [
 "t": "Activating specific handball’s defensive motor behaviors in young female players: A non-linear approach",
 "a": "S Espoz-Lazo, C Farías-Valenzuela, C Hinojosa-Torres, ...",
 "v": "Children 10 (3), 469, 2023",
-"c": 21,
+"c": 22,
 "y": 2023,
 "l": "salud",
 "first": false
@@ -1385,7 +1385,7 @@ window.PUBS = [
 "t": "Diferencias en las acciones defensivas y ofensivas de porteros clasificados y no clasificados a la Copa del Mundo FIFA 2018 (differences in defensive and offensive actions of …",
 "a": "V Mercado-Hernández, D Duclos-Bastías, F Giakoni-Ramírez",
 "v": "Retos 44, 928-935, 2022",
-"c": 10,
+"c": 11,
 "y": 2022,
 "l": "salud",
 "first": false
@@ -1421,20 +1421,20 @@ window.PUBS = [
 "first": false
 },
 {
-"id": "9ZlFYXVOiuMC",
-"t": "Associations between physical activity level and health services use in Spanish adults",
-"a": "Á Denche-Zamorano, M Mendoza-Muñoz, J Carlos-Vivas, ...",
-"v": "International Journal of Environmental Research and Public Health 19 (14), 8867, 2022",
-"c": 6,
+"id": "tKAzc9rXhukC",
+"t": "Reasons for school dropout: A case study in southern Chilean schools.",
+"a": "CA Hernández, CF Jiménez, CM Manzano, F Giakoni-Ramírez, ...",
+"v": "Turkish Online Journal of Qualitative Inquiry 13 (1), 140, 2022",
+"c": 7,
 "y": 2022,
 "l": "salud",
 "first": false
 },
 {
-"id": "tKAzc9rXhukC",
-"t": "Reasons for school dropout: A case study in southern Chilean schools.",
-"a": "CA Hernández, CF Jiménez, CM Manzano, F Giakoni-Ramírez, ...",
-"v": "Turkish Online Journal of Qualitative Inquiry 13 (1), 140, 2022",
+"id": "9ZlFYXVOiuMC",
+"t": "Associations between physical activity level and health services use in Spanish adults",
+"a": "Á Denche-Zamorano, M Mendoza-Muñoz, J Carlos-Vivas, ...",
+"v": "International Journal of Environmental Research and Public Health 19 (14), 8867, 2022",
 "c": 6,
 "y": 2022,
 "l": "salud",
@@ -1449,6 +1449,16 @@ window.PUBS = [
 "y": 2022,
 "l": "gestion",
 "first": true
+},
+{
+"id": "_kc_bZDykSQC",
+"t": "Diferencias en las acciones defensivas y ofensivas de porteros clasificados y no clasificados a la Copa del Mundo FIFA 2018",
+"a": "VM Hernández, DD Bastías, FG Ramírez",
+"v": "Retos: nuevas tendencias en educación física, deporte y recreación, 928-935, 2022",
+"c": 2,
+"y": 2022,
+"l": "gestion",
+"first": false
 },
 {
 "id": "NaGl4SEjCO4C",
@@ -1468,16 +1478,6 @@ window.PUBS = [
 "c": 1,
 "y": 2022,
 "l": "salud",
-"first": false
-},
-{
-"id": "_kc_bZDykSQC",
-"t": "Diferencias en las acciones defensivas y ofensivas de porteros clasificados y no clasificados a la Copa del Mundo FIFA 2018",
-"a": "VM Hernández, DD Bastías, FG Ramírez",
-"v": "Retos: nuevas tendencias en educación física, deporte y recreación, 928-935, 2022",
-"c": 1,
-"y": 2022,
-"l": "gestion",
 "first": false
 },
 {
@@ -1505,7 +1505,7 @@ window.PUBS = [
 "t": "Educación Física en Chile: tiempo de dedicación y su influencia en la condición física, composición corporal y nivel de actividad física en escolares (Physical Education in …",
 "a": "F Giakoni, PP Bettancourt, D Duclos-Bastías",
 "v": "Retos 39, 24-29, 2021",
-"c": 79,
+"c": 80,
 "y": 2021,
 "l": "salud",
 "first": true
